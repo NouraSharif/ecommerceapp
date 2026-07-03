@@ -36,7 +36,7 @@ dependencies:
   cupertino_icons: ^1.0.8
   get: ^4.7.3
   #DataTime
-  jiffy: ^6.4.4
+  jiffy: ^6.4.5
   intl: ^0.20.2
   http: ^1.6.0
   #Images
