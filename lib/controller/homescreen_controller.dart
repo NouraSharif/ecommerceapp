@@ -1,4 +1,5 @@
 import 'package:ecommerceapp/view/screen/home.dart';
+import 'package:ecommerceapp/view/screen/notification.dart';
 import 'package:ecommerceapp/view/screen/settings.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get_state_manager/src/simple/get_controllers.dart';
@@ -10,9 +11,8 @@ abstract class HomeScreen extends GetxController {
 class HomeScreenControllerImp extends HomeScreen {
   int currentpage = 0;
   List<Widget> listpage = [
-    // const HomePage(),
     HomePage(),
-    Center(child: Text("Settings")),
+    NotificationScreen(),
     Center(child: Text("favorit")),
     SettingsPage(),
   ];

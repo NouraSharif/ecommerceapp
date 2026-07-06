@@ -100,6 +100,7 @@ class HomeControllerImp extends HomeController {
 
     initialData();
     search = TextEditingController();
+    // FirebaseMessaging.instance.subscribeToTopic("users");
   }
 
   @override
