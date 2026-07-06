@@ -63,7 +63,7 @@ class OrdersPendingController extends GetxController {
     update();
   }
 
-  resfreshOrders() async {
+  refreshOrders() async {
     await getOrders();
   }
 

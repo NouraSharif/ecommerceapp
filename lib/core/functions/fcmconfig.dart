@@ -36,6 +36,6 @@ refreshOrdersPage(data) {
   OrdersPendingController controller = Get.find();
   if (Get.currentRoute == '/pending' &&
       data['pagename'] == 'refreshorderpending') {
-    controller.resfreshOrders();
+    controller.refreshOrders();
   }
 }
