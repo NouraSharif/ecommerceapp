@@ -38,5 +38,7 @@ class NotificationController extends GetxController {
     super.onInit();
   }
 
-  /// Refresh notifications when the screen is opened.
+
+
+
 }

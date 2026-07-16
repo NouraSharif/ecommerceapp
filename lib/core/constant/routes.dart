@@ -32,4 +32,7 @@ class AppRoute {
   static const String checkout = "/checkout";
   static const String pending = "/pending";
   static const String archive = "/archive";
+
+  //ordersdetails
+  static const String ordersDetails = "/ordersdetails";
 }

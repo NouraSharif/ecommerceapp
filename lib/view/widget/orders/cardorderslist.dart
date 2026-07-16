@@ -1,7 +1,10 @@
 import 'package:ecommerceapp/controller/orders/pending_controller.dart';
 import 'package:ecommerceapp/core/constant/color.dart';
+import 'package:ecommerceapp/core/constant/routes.dart';
 import 'package:ecommerceapp/data/model/ordersmodel.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
 import 'package:get/get_state_manager/src/simple/get_view.dart';
 import 'package:jiffy/jiffy.dart';
 
@@ -75,7 +78,12 @@ class CardOrdersList extends GetView<OrdersPendingController> {
                 MaterialButton(
                   color: AppColor.primarycolor,
                   textColor: Colors.white,
-                  onPressed: () {},
+                  onPressed: () {
+                    Get.toNamed(
+                      AppRoute.ordersDetails,
+                      arguments: {"ordersModel": listdata},
+                    );
+                  },
                   child: Text('Details'),
                 ),
               ],
