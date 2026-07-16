@@ -20,6 +20,7 @@ import 'package:ecommerceapp/view/screen/language.dart';
 import 'package:ecommerceapp/view/screen/myfavorite.dart';
 import 'package:ecommerceapp/view/screen/onboarding.dart';
 import 'package:ecommerceapp/view/screen/orders/archive.dart';
+import 'package:ecommerceapp/view/screen/orders/details.dart';
 import 'package:ecommerceapp/view/screen/orders/pending.dart';
 import 'package:ecommerceapp/view/screen/productdetails.dart';
 import 'package:ecommerceapp/view/screen/settings.dart';
@@ -67,4 +68,6 @@ List<GetPage<dynamic>> routes = [
 
   GetPage(name: AppRoute.pending, page: () => const PendingScreen()),
   GetPage(name: AppRoute.archive, page: () => const ArchiveScreen()),
+
+  GetPage(name: AppRoute.ordersDetails, page: () => const OrdersDetails()),
 ];

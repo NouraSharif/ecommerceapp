@@ -56,4 +56,7 @@ class AppLink {
 
   //================notification==============
   static const String notification = "$server/notification.php";
+
+  //================ordersdetails================
+  static const String ordersdetails = "$orders/details.php";
 }
