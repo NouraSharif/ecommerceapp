@@ -86,6 +86,17 @@ class CardOrdersList extends GetView<OrdersPendingController> {
                   },
                   child: Text('Details'),
                 ),
+                if (listdata.ordersStatus! == 0) ...[
+                  Spacer(),
+                  MaterialButton(
+                    color: AppColor.primarycolor,
+                    textColor: Colors.white,
+                    onPressed: () {
+                      controller.deleteOrder(listdata.ordersId.toString());
+                    },
+                    child: Text('Detlete'),
+                  ),
+                ],
               ],
             ),
           ],

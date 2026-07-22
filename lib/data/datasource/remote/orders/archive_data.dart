@@ -5,7 +5,7 @@ class OrdersArchiveData {
   Crud crud = Crud();
 
   ordersArchive(String userId) async {
-    var response = await crud.postData(AppLink.archive, {"userId": userId});
+    var response = await crud.postData(AppLink.archive, {"usersid": userId});
     return response.fold((l) => l, (r) => r);
   }
 }

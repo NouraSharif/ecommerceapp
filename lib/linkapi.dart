@@ -53,6 +53,7 @@ class AppLink {
   static const String checkout = "$orders/checkout.php";
   static const String pending = "$orders/pending.php";
   static const String archive = "$orders/archive.php";
+  static const String delete = "$orders/delete.php";
 
   //================notification==============
   static const String notification = "$server/notification.php";

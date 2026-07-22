@@ -8,4 +8,9 @@ class OrdersPendingData {
     var response = await crud.postData(AppLink.pending, {"usersid": userId});
     return response.fold((l) => l, (r) => r);
   }
+
+  ordersDelete(String orderId) async {
+    var response = await crud.postData(AppLink.delete, {"ordersid": orderId});
+    return response.fold((l) => l, (r) => r);
+  }
 }
