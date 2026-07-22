@@ -37,6 +37,8 @@ class OrdersPendingController extends GetxController {
     } else if (val == 1) {
       return "The order is being prepare";
     } else if (val == 2) {
+      return "Ready To Picked up by delivery man";
+    } else if (val == 3) {
       return "On the way";
     } else {
       return "archive";
@@ -56,6 +58,22 @@ class OrdersPendingController extends GetxController {
         ordersPendingList.clear();
         List data = response['data'];
         ordersPendingList.addAll(data.map((e) => OrdersModel.fromJson(e)));
+      } else {
+        statusRequest = StatusRequest.failure;
+      }
+    }
+    update();
+  }
+
+  deleteOrder(String orderId) async {
+    statusRequest = StatusRequest.loading;
+    update();
+    var response = await ordersPendingData.ordersDelete(orderId);
+    print("======================$response");
+    statusRequest = handlingData(response);
+    if (statusRequest == StatusRequest.success) {
+      if (response['status'] == "success") {
+        refreshOrders();
       } else {
         statusRequest = StatusRequest.failure;
       }
