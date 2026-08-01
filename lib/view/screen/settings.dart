@@ -6,6 +6,7 @@ import 'package:get/get_core/src/get_main.dart';
 import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:get/get_navigation/get_navigation.dart';
 import 'package:get/get_state_manager/src/simple/get_state.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
@@ -130,18 +131,16 @@ class SettingsPage extends StatelessWidget {
                               ),
                             ),
                             ListTile(
-                              onTap: () {},
-
+                              onTap: () {
+                                launchUrl(Uri.parse('tel:+1-555-010-999'));
+                              },
                               title: Text(
                                 "Concat us",
                                 style: TextStyle(fontWeight: FontWeight.bold),
                               ),
-                              trailing: IconButton(
-                                onPressed: () {},
-                                icon: Icon(
-                                  Icons.phone_callback_outlined,
-                                  size: 28,
-                                ),
+                              trailing: Icon(
+                                Icons.phone_callback_outlined,
+                                size: 28,
                               ),
                             ),
                             ListTile(

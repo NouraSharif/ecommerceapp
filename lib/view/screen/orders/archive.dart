@@ -1,6 +1,6 @@
 import 'package:ecommerceapp/controller/orders/archive_controller.dart';
 import 'package:ecommerceapp/core/class/handlingdataview.dart';
-import 'package:ecommerceapp/view/widget/orders/cardorderslist_archive.dart';
+import 'package:ecommerceapp/view/widget/orders/orderlistcardarchive.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 

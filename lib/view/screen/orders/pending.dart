@@ -1,6 +1,6 @@
 import 'package:ecommerceapp/controller/orders/pending_controller.dart';
 import 'package:ecommerceapp/core/class/handlingdataview.dart';
-import 'package:ecommerceapp/view/widget/orders/cardorderslist.dart';
+import 'package:ecommerceapp/view/widget/orders/orderlistcard.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
