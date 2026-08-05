@@ -1,5 +1,6 @@
 import 'package:ecommerceapp/view/screen/home.dart';
 import 'package:ecommerceapp/view/screen/notification.dart';
+import 'package:ecommerceapp/view/screen/offers.dart';
 import 'package:ecommerceapp/view/screen/settings.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get_state_manager/src/simple/get_controllers.dart';
@@ -13,21 +14,16 @@ class HomeScreenControllerImp extends HomeScreen {
   List<Widget> listpage = [
     HomePage(),
     NotificationScreen(),
-    Center(child: Text("favorit")),
+    OffersView(),
     SettingsPage(),
   ];
 
   List buttonappbar = [
-    {"icon": Icon(Icons.home)},
-    {"icon": Icon(Icons.notifications_active_outlined)},
-    {"icon": Icon(Icons.person_pin_sharp)},
-    {"icon": Icon(Icons.settings)},
+    {"home": Icon(Icons.home)},
+    {"notifications": Icon(Icons.notifications_active_outlined)},
+    {"offers": Icon(Icons.offline_bolt_outlined)},
+    {"settings": Icon(Icons.settings)},
   ];
-
-  @override
-  void onInit() {
-    super.onInit();
-  }
 
   @override
   changePage(value) {
