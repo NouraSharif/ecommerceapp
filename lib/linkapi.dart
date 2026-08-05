@@ -60,4 +60,7 @@ class AppLink {
 
   //================ordersdetails================
   static const String ordersdetails = "$orders/details.php";
+
+  //================offers================
+  static const String offers = "$server/offers.php";
 }

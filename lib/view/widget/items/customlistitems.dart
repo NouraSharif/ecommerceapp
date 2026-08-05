@@ -11,6 +11,8 @@ import 'package:get/get_instance/src/extension_instance.dart';
 import 'package:get/state_manager.dart';
 
 class CustomListItems extends StatelessWidget {
+  const CustomListItems({super.key});
+
   @override
   Widget build(BuildContext context) {
     FavoriteController controllerfav = Get.put(FavoriteController());
@@ -70,7 +72,6 @@ class ListItems extends GetView<ItemsControllerImp> {
                     padding: const EdgeInsets.only(top: 11.0),
                     child: Hero(
                       tag: itemsModel.itemsId!,
-
                       child: Builder(
                         builder: (context) {
                           print("IMAGE NAME: ${itemsModel.itemsImage}");
@@ -102,7 +103,6 @@ class ListItems extends GetView<ItemsControllerImp> {
                   ),
                 ),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
                     Text(
                       "   Rating ",
@@ -112,7 +112,7 @@ class ListItems extends GetView<ItemsControllerImp> {
                         fontSize: 16,
                       ),
                     ),
-
+                    Spacer(),
                     ...List.generate(
                       4,
                       (index) => Icon(Icons.star, color: Colors.amber),

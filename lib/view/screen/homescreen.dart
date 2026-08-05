@@ -41,7 +41,7 @@ class HomeScreen extends StatelessWidget {
                   Row(
                     children: [
                       CustomButtomAppBar(
-                        icon: controller.buttonappbar[0]["icon"].icon,
+                        icon: controller.buttonappbar[0]["home"].icon,
                         color:
                             controller.currentpage == 0
                                 ? AppColor.primarycolor
@@ -51,7 +51,7 @@ class HomeScreen extends StatelessWidget {
                         },
                       ),
                       CustomButtomAppBar(
-                        icon: controller.buttonappbar[1]["icon"].icon,
+                        icon: controller.buttonappbar[1]["notifications"].icon,
                         color:
                             controller.currentpage == 1
                                 ? AppColor.primarycolor
@@ -66,7 +66,7 @@ class HomeScreen extends StatelessWidget {
                   Row(
                     children: [
                       CustomButtomAppBar(
-                        icon: controller.buttonappbar[2]["icon"].icon,
+                        icon: controller.buttonappbar[2]["offers"].icon,
                         color:
                             controller.currentpage == 2
                                 ? AppColor.primarycolor
@@ -76,7 +76,7 @@ class HomeScreen extends StatelessWidget {
                         },
                       ),
                       CustomButtomAppBar(
-                        icon: controller.buttonappbar[3]["icon"].icon,
+                        icon: controller.buttonappbar[3]["settings"].icon,
                         color:
                             controller.currentpage == 3
                                 ? AppColor.primarycolor

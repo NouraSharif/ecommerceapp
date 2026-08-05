@@ -1,3 +1,10 @@
 {
-    "cmake.sourceDirectory": "D:/EcommerceProject/FlutterApp/linux"
+    "cmake.sourceDirectory": "D:/EcommerceProject/FlutterApp/linux",
+    "python-envs.pythonProjects": [
+        {
+            "path": "lib",
+            "envManager": "ms-python.python:venv",
+            "packageManager": "ms-python.python:pip"
+        }
+    ]
 }
