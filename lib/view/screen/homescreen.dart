@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:ecommerceapp/controller/homescreen_controller.dart';
 import 'package:ecommerceapp/core/constant/color.dart';
 import 'package:ecommerceapp/core/constant/routes.dart';
@@ -90,7 +92,22 @@ class HomeScreen extends StatelessWidget {
                 ],
               ),
             ),
-            body: controller.listpage.elementAt(controller.currentpage),
+            body: PopScope(
+              canPop: false,
+              onPopInvokedWithResult: (didPop, result) {
+                Get.defaultDialog(
+                  titlePadding: EdgeInsets.only(top: 10),
+                  title: "Warning",
+                  middleText: "Are you sure you want to exit the app?",
+                  buttonColor: AppColor.primarycolor,
+                  onCancel: () {},
+                  onConfirm: () {
+                    exit(0);
+                  },
+                );
+              },
+              child: controller.listpage.elementAt(controller.currentpage),
+            ),
           ),
     );
   }
